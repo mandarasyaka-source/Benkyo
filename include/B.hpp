@@ -6,4 +6,5 @@ class B : public A {
 public:
     B();
     ~B() override;
+    void print_type() const override;
 };
