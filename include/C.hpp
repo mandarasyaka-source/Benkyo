@@ -2,12 +2,12 @@
 
 #include <memory>
 
-#include "A.hpp"
+#include "B.hpp"
 
 class C {
 public:
     C();
 
 private:
-    std::unique_ptr<A> a_;
+    std::unique_ptr<B> b_;
 };
